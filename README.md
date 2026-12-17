@@ -120,4 +120,4 @@ Model predicts Jan-2027 will be a Profit month because calculated sales (180333)
 
 ---
 
-## 📁 Project Structure
+
