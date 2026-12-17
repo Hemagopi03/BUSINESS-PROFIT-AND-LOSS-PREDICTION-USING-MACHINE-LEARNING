@@ -119,5 +119,18 @@ Model predicts Jan-2027 will be a Profit month because calculated sales (180333)
 3. Swiggy + Zomato = 50% of total sales, Direct sales is most profitable
 
 ---
+## 👩‍💻 Developer
 
+**Hemalatha Balakumar**
+
+B.E. Computer Science and Engineering
+
+GitHub: https://github.com/Hemagopi03
+
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository and share your feedback.
+
+**Thank you for visiting my project!**
 
